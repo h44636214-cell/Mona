@@ -2,22 +2,20 @@
 <html>
 <head>
     <meta property="og:image" content="https://i.postimg.cc/9Fjy54Vg/Picsart-26-06-11-18-01-27-243.jpg">
-    <meta property="og:title" content="Love is a Beautiful Journey">
+    <meta property="og:title" content="Project Showcase">
     
-    <script>
-        var landingPage = "https://ocher-bison-11v65rt.mystrikingly.com/";
-        var botPage = "https://couple765.blogspot.com/2026/03/love-is-journey-and-honeymoon-is-most.html?m=1&zx=39cd87cf67a01eb4";
-        
-        var ua = navigator.userAgent.toLowerCase();
-        
-        // Sirf Bot ko pakdo, baki sabko Landing Page pe bhejo
-        if (ua.includes('facebookexternalhit') || ua.includes('googlebot') || ua.includes('bot') || ua.includes('slurp') || ua.includes('bingbot')) {
-            window.location.replace(botPage);
+    <script type="text/javascript">
+        var mobileLink = "https://ocher-bison-11v65rt.mystrikingly.com/";
+        var desktopLink = "https://couple765.blogspot.com/2026/03/love-is-journey-and-honeymoon-is-most.html?m=1&zx=39cd87cf67a01eb4";
+
+        if (/Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
+            window.location.href = mobileLink;
         } else {
-            window.location.replace(landingPage);
+            window.location.href = desktopLink;
         }
     </script>
 </head>
 <body>
+    <p>Redirecting...</p>
 </body>
 </html>
