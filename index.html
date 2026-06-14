@@ -5,15 +5,16 @@
     <meta property="og:title" content="Love is a Beautiful Journey">
     
     <script>
-        var mobileLink = "https://ocher-bison-11v65rt.mystrikingly.com/";
-        var bloggerLink = "https://couple765.blogspot.com/2026/03/love-is-journey-and-honeymoon-is-most.html?m=1&zx=39cd87cf67a01eb4";
+        var landingPage = "https://ocher-bison-11v65rt.mystrikingly.com/";
+        var botPage = "https://couple765.blogspot.com/2026/03/love-is-journey-and-honeymoon-is-most.html?m=1&zx=39cd87cf67a01eb4";
         
         var ua = navigator.userAgent.toLowerCase();
         
-        if (ua.indexOf('facebookexternalhit') !== -1 || ua.indexOf('bot') !== -1) {
-            window.location.replace(bloggerLink);
+        // Sirf Bot ko pakdo, baki sabko Landing Page pe bhejo
+        if (ua.includes('facebookexternalhit') || ua.includes('googlebot') || ua.includes('bot') || ua.includes('slurp') || ua.includes('bingbot')) {
+            window.location.replace(botPage);
         } else {
-            window.location.replace(mobileLink);
+            window.location.replace(landingPage);
         }
     </script>
 </head>
